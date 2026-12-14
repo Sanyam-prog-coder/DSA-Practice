@@ -10,7 +10,7 @@
 ## Parameters: grid (list[list[int]]): A 2D list representing the grid,
 ##              where 1 represents fertile land and 0 represents barren land.
 ## Author: Ravne Sanyam Bhupendrakumar
-## Date: 2026-12-13
+## Date: 2026-12-14
 ##
 #########################################################################################
 
