@@ -1,5 +1,6 @@
 #########################################################################################
 ##
+##  Problem: Decrypt String from Alphabet to Integer Mapping
 ##  Function: replaceDigits
 ##  Description: Replaces each digit in the input string with a character that is
 ##               shifted from the previous character by the value of the digit.
