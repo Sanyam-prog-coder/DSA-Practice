@@ -1,6 +1,7 @@
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////
 //
-// Problem Statement: https://leetcode.com/problems/check-if-a-string-is-a-prefix-of-array/
+// Problem Statement: Check If String Is a Prefix of Array
+//                    https://leetcode.com/problems/check-if-a-string-is-a-prefix-of-array/
 // Function Name: isPrefixString
 // Description: Given a string s and an array of strings words, return true if s is a prefix string of words, or false otherwise.
 //
