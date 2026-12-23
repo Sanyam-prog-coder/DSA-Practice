@@ -11,6 +11,8 @@ import java.util.Arrays;
  *              last seen position, and accumulates this value to get the final result.
  * Parameters: s (String): The input string.
  * Returns: long: The total appeal of all substrings of the input string.
+ * Author: Ravne Sanyam Bhupendrakumar
+ * Date: 2026-12-23
  *
 ------------------------------------------------------------------------------------------------------------------
 */
