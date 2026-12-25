@@ -19,7 +19,7 @@ import java.util.List;
  *
  ********************************************************************************************************/
 
-class Solution 
+class Program10 
 {
     public int minDeletion(String s, int k) 
     {
@@ -60,7 +60,7 @@ class Solution
 
     public static void main(String[] args) 
     {
-        Solution solver = new Solution();
+        Program10 solver = new Program10();
 
         List<TestCase> testCases = List.of(
             new TestCase("abc", 2, 1, "Example 1: remove one character ('a', 'b', or 'c')"),
