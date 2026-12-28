@@ -9,7 +9,7 @@ from typing import List
 ##              bottom-right coordinates of the rectangle that encompasses the farmland.
 ## Parameters: land (list[list[int]]): A 2D list representing the farmland,
 ##              where 1 represents farmland and 0 represents non-farmland.  
-## Author: Ravne Sanyam Bhupendrakumar
+## Author: Ravne Sanyam Bhupendrakumar  
 ## Date: 2026-12-15
 ##
 ###################################################################################################

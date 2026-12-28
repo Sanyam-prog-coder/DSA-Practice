@@ -2,7 +2,7 @@ from functools import lru_cache
 
 ########################################################################################################
 ##
-## Problem: 2060. Check if an Original String Exists Given Two Encoded Strings
+## Problem: Check if an Original String Exists Given Two Encoded Strings
 ## Function: possiblyEquals(self, s1: str, s2: str) -> bool
 ## Description: Given two encoded strings s1 and s2, determine if there exists an original string 
 ##              that can be encoded to both s1 and s2. The encoding replaces any substring of digits

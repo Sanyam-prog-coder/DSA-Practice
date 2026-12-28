@@ -12,7 +12,7 @@ import java.util.*;
 ** Date: 2026-Dec-26
 ** 
 ***************************************************************************************************/
-class Solution 
+class Program14 
 {
     public List<Integer> bulbsOn(int[] bulbs) 
     {
@@ -31,7 +31,7 @@ class Solution
 
     public static void main(String[] args) 
     {
-        Solution sol = new Solution();
+        Program14 sol = new Program14();
         System.out.println(sol.bulbsOn(new int[]{10, 30, 20, 10})); // [20, 30]
         System.out.println(sol.bulbsOn(new int[]{100, 100}));       // []
     }
