@@ -8,6 +8,7 @@
 ** Return:      string - the k-th distinct string, or "" if not found
 ** Author:      Ravne Sanyam Bhupendrakumar
 ** Date:        30-Dec-2026
+**
 ----------------------------------------------------------------------------------------------------------*/
 
 function kthDistinct(arr, k) {
